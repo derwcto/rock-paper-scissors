@@ -1,2 +1,1 @@
-# rock-paper-scissors
-A interactive game
+https://github.com/derwcto/rock-paper-scissors
